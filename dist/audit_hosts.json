@@ -45,8 +45,8 @@
     },
     {
       "host": "l.cztvcloud.com",
-      "count": 97,
-      "kw_ratio": 0.701,
+      "count": 96,
+      "kw_ratio": 0.7083,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -59,8 +59,8 @@
     },
     {
       "host": "live.metshop.top",
-      "count": 70,
-      "kw_ratio": 0.5429,
+      "count": 71,
+      "kw_ratio": 0.5493,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -80,8 +80,8 @@
     },
     {
       "host": "ali-m-l.cztv.com",
-      "count": 45,
-      "kw_ratio": 0.6,
+      "count": 46,
+      "kw_ratio": 0.6087,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -212,6 +212,13 @@
       "blocked": false
     },
     {
+      "host": "live.264788.xyz",
+      "count": 13,
+      "kw_ratio": 0.8462,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
       "host": "livestream-bt.nmtv.cn",
       "count": 13,
       "kw_ratio": 0.6923,
@@ -226,9 +233,9 @@
       "blocked": false
     },
     {
-      "host": "live.264788.xyz",
+      "host": "0472.org",
       "count": 11,
-      "kw_ratio": 0.8182,
+      "kw_ratio": 1.0,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -341,13 +348,6 @@
       "host": "ksdlive.gwpd.iqilu.com",
       "count": 9,
       "kw_ratio": 0.5556,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
-      "host": "video.dztv.tv:1935",
-      "count": 9,
-      "kw_ratio": 1.0,
       "song_ratio": 0.0,
       "blocked": false
     }
