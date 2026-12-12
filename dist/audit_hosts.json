@@ -59,8 +59,8 @@
     },
     {
       "host": "live.metshop.top",
-      "count": 68,
-      "kw_ratio": 0.5588,
+      "count": 60,
+      "kw_ratio": 0.6,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -103,6 +103,13 @@
       "host": "live.streamingfast.net",
       "count": 32,
       "kw_ratio": 0.0938,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
+      "host": "120.76.248.139",
+      "count": 30,
+      "kw_ratio": 0.7333,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -177,6 +184,13 @@
       "blocked": false
     },
     {
+      "host": "live.zohi.tv",
+      "count": 14,
+      "kw_ratio": 0.8571,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
       "host": "123.163.119.21:9601",
       "count": 14,
       "kw_ratio": 0.5,
@@ -198,13 +212,6 @@
       "blocked": false
     },
     {
-      "host": "live.zohi.tv",
-      "count": 13,
-      "kw_ratio": 0.8462,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
       "host": "weblive.hebtv.com",
       "count": 13,
       "kw_ratio": 0.6154,
@@ -222,6 +229,13 @@
       "host": "stream2.xiancity.cn",
       "count": 11,
       "kw_ratio": 0.5455,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
+      "host": "0472.org",
+      "count": 11,
+      "kw_ratio": 1.0,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -264,13 +278,6 @@
       "host": "live.nbs.cn",
       "count": 10,
       "kw_ratio": 0.5,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
-      "host": "0472.org",
-      "count": 10,
-      "kw_ratio": 1.0,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -324,6 +331,13 @@
       "blocked": false
     },
     {
+      "host": "123.146.162.24:8017",
+      "count": 9,
+      "kw_ratio": 0.4444,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
       "host": "live.appwuhan.com",
       "count": 9,
       "kw_ratio": 1.0,
@@ -334,20 +348,6 @@
       "host": "ksdlive.gwpd.iqilu.com",
       "count": 9,
       "kw_ratio": 0.5556,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
-      "host": "video.dztv.tv:1935",
-      "count": 9,
-      "kw_ratio": 1.0,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
-      "host": "live.xtgdw.cn:1935",
-      "count": 9,
-      "kw_ratio": 0.6667,
       "song_ratio": 0.0,
       "blocked": false
     }
