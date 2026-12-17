@@ -163,17 +163,17 @@
       "blocked": false
     },
     {
+      "host": "live.264788.xyz",
+      "count": 17,
+      "kw_ratio": 0.8824,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
       "host": "stream.hndt.com",
       "count": 16,
       "kw_ratio": 0.75,
       "song_ratio": 0.0625,
-      "blocked": false
-    },
-    {
-      "host": "live.264788.xyz",
-      "count": 15,
-      "kw_ratio": 0.8667,
-      "song_ratio": 0.0,
       "blocked": false
     },
     {
