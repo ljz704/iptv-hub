@@ -59,8 +59,8 @@
     },
     {
       "host": "live.metshop.top",
-      "count": 69,
-      "kw_ratio": 0.5362,
+      "count": 70,
+      "kw_ratio": 0.5571,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -80,8 +80,8 @@
     },
     {
       "host": "ali-m-l.cztv.com",
-      "count": 46,
-      "kw_ratio": 0.6087,
+      "count": 45,
+      "kw_ratio": 0.6222,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -156,17 +156,17 @@
       "blocked": false
     },
     {
-      "host": "live.264788.xyz",
-      "count": 18,
-      "kw_ratio": 0.8889,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
       "host": "35848.hlsplay.aodianyun.com",
       "count": 17,
       "kw_ratio": 0.1176,
       "song_ratio": 0.2941,
+      "blocked": false
+    },
+    {
+      "host": "live.264788.xyz",
+      "count": 17,
+      "kw_ratio": 0.8824,
+      "song_ratio": 0.0,
       "blocked": false
     },
     {
@@ -233,6 +233,20 @@
       "blocked": false
     },
     {
+      "host": "0472.org",
+      "count": 11,
+      "kw_ratio": 1.0,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
+      "host": "jwcdnqx.hebyun.com.cn",
+      "count": 11,
+      "kw_ratio": 0.7273,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
       "host": "stream.rcs.revma.com",
       "count": 11,
       "kw_ratio": 0.7273,
@@ -268,9 +282,9 @@
       "blocked": false
     },
     {
-      "host": "jwcdnqx.hebyun.com.cn",
+      "host": "stream5.jlntv.cn",
       "count": 10,
-      "kw_ratio": 0.7,
+      "kw_ratio": 0.3,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -334,20 +348,6 @@
       "host": "ksdlive.gwpd.iqilu.com",
       "count": 9,
       "kw_ratio": 0.5556,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
-      "host": "video.dztv.tv:1935",
-      "count": 9,
-      "kw_ratio": 1.0,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
-      "host": "live.xtgdw.cn:1935",
-      "count": 9,
-      "kw_ratio": 0.6667,
       "song_ratio": 0.0,
       "blocked": false
     }
