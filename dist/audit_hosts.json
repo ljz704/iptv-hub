@@ -45,8 +45,8 @@
     },
     {
       "host": "l.cztvcloud.com",
-      "count": 82,
-      "kw_ratio": 0.6951,
+      "count": 80,
+      "kw_ratio": 0.7,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -149,6 +149,13 @@
       "blocked": false
     },
     {
+      "host": "live.264788.xyz",
+      "count": 18,
+      "kw_ratio": 0.8889,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
       "host": "35848.hlsplay.aodianyun.com",
       "count": 17,
       "kw_ratio": 0.1176,
@@ -156,17 +163,17 @@
       "blocked": false
     },
     {
-      "host": "live.264788.xyz",
-      "count": 17,
-      "kw_ratio": 0.8824,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
       "host": "stream.hndt.com",
       "count": 16,
       "kw_ratio": 0.75,
       "song_ratio": 0.0625,
+      "blocked": false
+    },
+    {
+      "host": "70.39.201.210",
+      "count": 15,
+      "kw_ratio": 0.2667,
+      "song_ratio": 0.0,
       "blocked": false
     },
     {
@@ -341,13 +348,6 @@
       "host": "video.dztv.tv:1935",
       "count": 9,
       "kw_ratio": 1.0,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
-      "host": "live.xtgdw.cn:1935",
-      "count": 9,
-      "kw_ratio": 0.6667,
       "song_ratio": 0.0,
       "blocked": false
     }
