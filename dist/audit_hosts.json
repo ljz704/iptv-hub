@@ -79,16 +79,16 @@
       "blocked": false
     },
     {
-      "host": "183.207.248.71",
-      "count": 35,
-      "kw_ratio": 0.7143,
+      "host": "ali-m-l.cztv.com",
+      "count": 36,
+      "kw_ratio": 0.5833,
       "song_ratio": 0.0,
       "blocked": false
     },
     {
-      "host": "ali-m-l.cztv.com",
-      "count": 34,
-      "kw_ratio": 0.5588,
+      "host": "183.207.248.71",
+      "count": 35,
+      "kw_ratio": 0.7143,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -226,13 +226,6 @@
       "blocked": false
     },
     {
-      "host": "0472.org",
-      "count": 11,
-      "kw_ratio": 1.0,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
       "host": "jwcdnqx.hebyun.com.cn",
       "count": 11,
       "kw_ratio": 0.7273,
@@ -271,6 +264,13 @@
       "host": "live.nbs.cn",
       "count": 10,
       "kw_ratio": 0.5,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
+      "host": "0472.org",
+      "count": 10,
+      "kw_ratio": 1.0,
       "song_ratio": 0.0,
       "blocked": false
     },
