@@ -45,8 +45,8 @@
     },
     {
       "host": "l.cztvcloud.com",
-      "count": 80,
-      "kw_ratio": 0.7,
+      "count": 82,
+      "kw_ratio": 0.6951,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -59,8 +59,8 @@
     },
     {
       "host": "live.metshop.top",
-      "count": 65,
-      "kw_ratio": 0.5538,
+      "count": 71,
+      "kw_ratio": 0.5493,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -79,16 +79,16 @@
       "blocked": false
     },
     {
-      "host": "ali-m-l.cztv.com",
+      "host": "183.207.248.71",
       "count": 35,
-      "kw_ratio": 0.5429,
+      "kw_ratio": 0.7143,
       "song_ratio": 0.0,
       "blocked": false
     },
     {
-      "host": "183.207.248.71",
-      "count": 35,
-      "kw_ratio": 0.7143,
+      "host": "ali-m-l.cztv.com",
+      "count": 34,
+      "kw_ratio": 0.5588,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -177,6 +177,13 @@
       "blocked": false
     },
     {
+      "host": "live.zohi.tv",
+      "count": 14,
+      "kw_ratio": 0.8571,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
       "host": "123.163.119.21:9601",
       "count": 14,
       "kw_ratio": 0.5,
@@ -198,13 +205,6 @@
       "blocked": false
     },
     {
-      "host": "live.zohi.tv",
-      "count": 13,
-      "kw_ratio": 0.8462,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
       "host": "weblive.hebtv.com",
       "count": 13,
       "kw_ratio": 0.6154,
@@ -222,13 +222,6 @@
       "host": "stream2.xiancity.cn",
       "count": 11,
       "kw_ratio": 0.5455,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
-      "host": "0472.org",
-      "count": 11,
-      "kw_ratio": 1.0,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -271,6 +264,20 @@
       "host": "live.nbs.cn",
       "count": 10,
       "kw_ratio": 0.5,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
+      "host": "0472.org",
+      "count": 10,
+      "kw_ratio": 1.0,
+      "song_ratio": 0.0,
+      "blocked": false
+    },
+    {
+      "host": "stream5.jlntv.cn",
+      "count": 10,
+      "kw_ratio": 0.3,
       "song_ratio": 0.0,
       "blocked": false
     },
@@ -341,13 +348,6 @@
       "host": "live.xtgdw.cn:1935",
       "count": 9,
       "kw_ratio": 0.6667,
-      "song_ratio": 0.0,
-      "blocked": false
-    },
-    {
-      "host": "stream8.jlntv.cn",
-      "count": 9,
-      "kw_ratio": 0.5556,
       "song_ratio": 0.0,
       "blocked": false
     }
