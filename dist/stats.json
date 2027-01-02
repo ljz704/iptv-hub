@@ -1,51 +1,51 @@
 {
-  "timestamp": "2027-01-02T05:24:57.666610+00:00",
-  "total": 2152,
-  "alive": 362,
-  "alive_ratio": 0.1682,
+  "timestamp": "2027-01-02T13:18:27.091497+00:00",
+  "total": 2147,
+  "alive": 342,
+  "alive_ratio": 0.1593,
   "per_upstream": {
     "imdazui-tvlist": {
       "raw": 1004,
       "parsed": 1004,
-      "alive": 28
+      "alive": 27
     },
     "vbskycn-iptv4": {
-      "raw": 1309,
-      "parsed": 305,
-      "alive": 248
+      "raw": 1304,
+      "parsed": 300,
+      "alive": 231
     },
     "iptv-org-cn": {
-      "raw": 1841,
+      "raw": 1836,
       "parsed": 532,
-      "alive": 75
+      "alive": 72
     },
     "yuechan-live": {
-      "raw": 1937,
+      "raw": 1932,
       "parsed": 96,
       "alive": 0
     },
     "iptv-org-hk": {
-      "raw": 1973,
+      "raw": 1968,
       "parsed": 36,
       "alive": 3
     },
     "iptv-org-tw": {
-      "raw": 2035,
+      "raw": 2030,
       "parsed": 62,
       "alive": 7
     },
     "iptv-org-mo": {
-      "raw": 2044,
+      "raw": 2039,
       "parsed": 9,
       "alive": 0
     },
     "tvbox-gao": {
-      "raw": 2058,
+      "raw": 2053,
       "parsed": 2934,
-      "alive": 1
+      "alive": 2
     }
   },
   "threshold": 0.35,
   "healthy": false,
-  "total_raw": 2295
+  "total_raw": 2290
 }
